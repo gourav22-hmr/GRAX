@@ -2431,13 +2431,19 @@ fun NowPlayingScreen(
                             onScrub = onScrub,
                             onScrubFinished = onScrubFinished,
                         ) {
-                            PlaybackQualityLabel(
-                                song = song,
-                                isLoading = isLoading,
+                            Row(
                                 modifier = Modifier
                                     .align(Alignment.Center)
                                     .padding(horizontal = 8.dp),
-                            )
+                                verticalAlignment = Alignment.CenterVertically,
+                            ) {
+                                PrysmMusicHapticsPill()
+                                Spacer(Modifier.width(8.dp))
+                                PlaybackQualityLabel(
+                                    song = song,
+                                    isLoading = isLoading,
+                                )
+                            }
                         }
                     },
                     transport = {
@@ -2858,13 +2864,19 @@ fun NowPlayingScreen(
                                     onScrub = onScrub,
                                     onScrubFinished = onScrubFinished,
                                 ) {
-                                    PlaybackQualityLabel(
-                                        song = song,
-                                        isLoading = isLoading,
+                                    Row(
                                         modifier = Modifier
                                             .align(Alignment.Center)
                                             .padding(horizontal = 8.dp),
-                                    )
+                                        verticalAlignment = Alignment.CenterVertically,
+                                    ) {
+                                        PrysmMusicHapticsPill()
+                                        Spacer(Modifier.width(8.dp))
+                                        PlaybackQualityLabel(
+                                            song = song,
+                                            isLoading = isLoading,
+                                        )
+                                    }
                                 }
                             },
                             transport = {
@@ -4918,13 +4930,19 @@ fun NowPlayingScreen(
                         onScrub = onScrub,
                         onScrubFinished = onScrubFinished,
                     ) {
-                        PlaybackQualityLabel(
-                            song = song,
-                            isLoading = isLoading,
+                        Row(
                             modifier = Modifier
                                 .align(Alignment.Center)
                                 .padding(horizontal = 8.dp),
-                        )
+                            verticalAlignment = Alignment.CenterVertically,
+                        ) {
+                            PrysmMusicHapticsPill()
+                            Spacer(Modifier.width(8.dp))
+                            PlaybackQualityLabel(
+                                song = song,
+                                isLoading = isLoading,
+                            )
+                        }
                     }
 
                     val transport: @Composable () -> Unit = {
