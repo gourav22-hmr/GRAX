@@ -1,4 +1,5 @@
 package com.music.bitchord
+import com.music.bitchord.playback.PrysmHapticEngine
 
 import android.Manifest
 import android.content.Context
@@ -456,6 +457,7 @@ internal fun <T> loadedWhole(songs: List<T>, continuation: String?): List<T> =
 class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        PrysmHapticEngine.init(this)
         enableEdgeToEdge()
         // Before the composition, so a cold launch from a widget's artwork has
         // the request already standing by the time BitChordApp first reads it.
